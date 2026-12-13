@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://sarah-cleo.github.io/Interactive-Climate-Dashboard/"><img src="assets/banner.svg" width="100%" alt="Climate dashboard. A rose of global carbon dioxide from 2020 to 2026, one glowing ring per year, with a clock hand ticking month by month."></a>
+  <a href="https://sarah-cleo-amiri.github.io/Interactive-Climate-Dashboard/"><img src="assets/banner.svg" width="100%" alt="Climate dashboard. A rose of global carbon dioxide from 2020 to 2026, one glowing ring per year, with a clock hand ticking month by month."></a>
 </p>
 
 <p align="center">
-  <a href="https://sarah-cleo.github.io/Interactive-Climate-Dashboard/"><img src="assets/button-dashboard.svg" height="52" alt="Open the live dashboard"></a>
+  <a href="https://sarah-cleo-amiri.github.io/Interactive-Climate-Dashboard/"><img src="assets/button-dashboard.svg" height="52" alt="Open the live dashboard"></a>
   &nbsp;
   <a href="retrieval/"><img src="assets/button-data.svg" height="52" alt="Get the data"></a>
 </p>
@@ -18,7 +18,7 @@ By **Sarah Cleo Amiri**. A growing set of interactive climate dashboards, drawn 
 
 The first dashboard, **Greenhouse gas roses**, shows carbon dioxide, methane and nitrous oxide as rose plots. Angle is the month, each ring is one year, and distance from the centre is the concentration, so every year's ring sits a little outside the last. You can rescale the roses, hover a year, open a rose with NOAA's uncertainty, and read a short guide to where the air was sampled and where the trends are heading.
 
-[**Open the live dashboard →**](https://sarah-cleo.github.io/Interactive-Climate-Dashboard/)
+[**Open the live dashboard →**](https://sarah-cleo-amiri.github.io/Interactive-Climate-Dashboard/)
 
 ![Greenhouse gas roses](docs/preview.png)
 
@@ -44,12 +44,12 @@ assets/                                 README banner, buttons and social previe
 1. Make sure `docs/`, `retrieval/`, `data/`, `assets/` and this `README.md` sit at the top level of the repository, not inside another folder.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, pick the branch `main` and the folder **`/docs`**, then press **Save**.
-4. After a minute or two, the **Actions** tab shows a green *pages build and deployment* run. The site is then live at **https://sarah-cleo.github.io/Interactive-Climate-Dashboard/**.
+4. After a minute or two, the **Actions** tab shows a green *pages build and deployment* run. The site is then live at **https://sarah-cleo-amiri.github.io/Interactive-Climate-Dashboard/**.
 5. Optional finishing touches:
    - Next to **About** on the repository page, click the gear and tick **Use your GitHub Pages website**.
    - Under **Settings → General → Social preview**, upload `assets/social-preview.png`.
 
-If your repository has a different name than `Interactive-Climate-Dashboard`, replace `sarah-cleo/Interactive-Climate-Dashboard` in two places: the links at the top of this README, and the retrieval links in `docs/index.html`.
+If your repository has a different name than `Interactive-Climate-Dashboard`, replace `sarah-cleo-amiri/Interactive-Climate-Dashboard` in two places: the links at the top of this README, and the retrieval links in `docs/index.html`.
 
 ## Get the data
 
